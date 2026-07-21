@@ -6,6 +6,7 @@
 |---|---|---|
 | DD-001 | Empresa SHLabs | Define la actividad, los servicios, los clientes y la organización interna de SHLabs. |
 | DD-002 | Necesidades de negocio | Identifica las necesidades internas y operativas que SHLabs debe cubrir para desarrollar su actividad. |
+| DD-003 | Requisitos de infraestructura | Transforma las necesidades de negocio de SHLabs en requisitos funcionales y no funcionales verificables. |
 
 
 ## Descripción
