@@ -1,5 +1,11 @@
 # Documentación
 
+## Indice
+
+| Identificador | Documento | Descripción |
+|---|---|---|
+| DD-001 | Empresa SHLabs | Define la actividad, los servicios, los clientes y la organización interna de SHLabs. |
+
 ## Descripción
 
 Esta carpeta contiene toda la documentación del proyecto **Enterprise Infrastructure Lab**.
