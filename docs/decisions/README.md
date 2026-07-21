@@ -1,5 +1,12 @@
 # Decisiones
 
+## Documentos
+
+| Identificador | Documento | Descripción |
+|---|---|---|
+| DD-001 | Empresa SHLabs | Define la actividad, los servicios, los clientes y la organización interna de SHLabs. |
+
+
 ## Descripción
 
 Esta carpeta almacena todos los documentos que recogen las decisiones técnicas tomadas durante el desarrollo del proyecto.
