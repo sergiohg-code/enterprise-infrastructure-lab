@@ -1,0 +1,32 @@
+# Decisiones
+
+## Descripción
+
+Esta carpeta almacena todos los documentos que recogen las decisiones técnicas tomadas durante el desarrollo del proyecto.
+
+Cada decisión documenta el problema planteado, las alternativas evaluadas, la solución elegida y los motivos que justifican dicha elección.
+
+El objetivo es mantener un historial claro de la evolución del proyecto y facilitar la comprensión de la infraestructura.
+
+---
+
+## Organización
+
+Cada documento seguirá un identificador único para facilitar su localización.
+
+Ejemplo:
+
+- DD-001 - Empresa SHLabs
+- DD-002 - Estructura del repositorio
+- DD-003 - Diseño de red
+
+La numeración será secuencial y nunca se reutilizará.
+
+---
+
+## Objetivo
+
+- Justificar las decisiones tomadas.
+- Mantener un historial técnico del proyecto.
+- Facilitar futuras modificaciones.
+- Documentar el razonamiento seguido durante el desarrollo.
