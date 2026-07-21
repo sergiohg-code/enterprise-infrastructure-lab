@@ -5,6 +5,7 @@
 | Identificador | Documento | Descripción |
 |---|---|---|
 | DD-001 | Empresa SHLabs | Define la actividad, los servicios, los clientes y la organización interna de SHLabs. |
+| DD-002 | Necesidades de negocio | Identifica las necesidades internas y operativas que SHLabs debe cubrir para desarrollar su actividad. |
 
 
 ## Descripción
