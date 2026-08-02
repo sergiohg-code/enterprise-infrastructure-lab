@@ -23,6 +23,7 @@ Las decisiones registradas en este documento se consideran aprobadas y únicamen
 | DA-003 | Almacenamiento | Las máquinas virtuales se almacenarán en un SSD externo dedicado. | Se separa el laboratorio del sistema operativo principal, se facilita la portabilidad y se simplifican las copias de seguridad. | ✅ |
 | DA-004 | Arquitectura | Cada máquina virtual tendrá una única responsabilidad. | Favorece la modularidad, facilita el mantenimiento y aproxima el laboratorio a una infraestructura profesional. | ✅ |
 | DA-005 | Recursos | Las máquinas virtuales solo permanecerán encendidas cuando sean necesarias. | Permite trabajar con el hardware disponible (16 GB de RAM) sin modificar el diseño de la infraestructura. | ✅ |
+| DA-006 | Implementación | La construcción de SHLabs comenzará por el diseño y configuración de la red base. | Una red estable y bien segmentada es un requisito previo para desplegar correctamente los servicios de identidad, servidores y plataformas posteriores. | ✅ |
 
 ---
 
